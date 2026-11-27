@@ -9,7 +9,8 @@
 5. Con suficiente XP, el usuario sube de nivel.
 6. La app cuenta la racha de días seguidos de cada hábito.
 7. El usuario puede ver su progreso en una pantalla de estadísticas.
-
+8. El usuario desbloquea logros automáticamente al cumplir condiciones (por ejemplo: primer hábito cumplido, racha de 7 días, llegar al nivel 5).
+9. El usuario puede ver los logros que ya desbloqueó y los que le faltan.
 ## Requisitos no funcionales (cómo debe comportarse)
 
 1. Cada usuario solo puede ver y modificar sus propios hábitos.
